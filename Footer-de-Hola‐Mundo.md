@@ -1,1 +1,1 @@
-## Created by Danilo Pietro || **All rights reserved**
+## Created by Danilo Pietro || All rights reserved
